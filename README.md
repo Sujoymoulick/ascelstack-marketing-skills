@@ -100,15 +100,24 @@ npx --yes skills@1.10.1 remove ascelstack-marketing-pack --yes
 
 Use `--global` in place of `--project` when updating a global installation. Add `--global` when removing it.
 
-## Contributors and upstream credits
+## Contributor wall
 
-| Contributor | Contribution |
-| --- | --- |
-| [Sujoy Moulick / AscelStack](https://github.com/Sujoymoulick) | Repository maintainer and original playbook pack |
-| [Corey Haines and Marketing Skills contributors](https://github.com/coreyhaines31/marketingskills/graphs/contributors) | A/B testing, copywriting, customer research, marketing psychology, and onboarding |
-| [vidual-labs and Digital Marketing Skills contributors](https://github.com/vidual-labs/digital-marketing-skills/graphs/contributors) | Source guides adapted for Instagram and LinkedIn organic audits |
+### Repository contributors
 
-See the [full repository contributor list](https://github.com/Sujoymoulick/ascelstack-marketing-skills/graphs/contributors). Vercel’s [Skills CLI](https://github.com/vercel-labs/skills) handles installation.
+| | Contributor | Role |
+| --- | --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/177207941?v=4" width="52" height="52" alt=""> | [Sujoy Moulick · @Sujoymoulick](https://github.com/Sujoymoulick) | Maintainer and original AscelStack playbooks |
+
+[View this repository’s contributors on GitHub](https://github.com/Sujoymoulick/ascelstack-marketing-skills/graphs/contributors)
+
+### Upstream authors
+
+| | Project | Included material |
+| --- | --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/34802794?v=4" width="52" height="52" alt=""> | [Corey Haines · Marketing Skills contributors](https://github.com/coreyhaines31/marketingskills/graphs/contributors) | A/B testing, copywriting, customer research, marketing psychology, and onboarding |
+| <img src="https://avatars.githubusercontent.com/u/214683620?v=4" width="52" height="52" alt=""> | [vidual-labs · Digital Marketing Skills contributors](https://github.com/vidual-labs/digital-marketing-skills/graphs/contributors) | Source guides adapted for Instagram and LinkedIn organic audits |
+
+Vercel’s [Skills CLI](https://github.com/vercel-labs/skills) handles installation. The [third-party notices](./THIRD_PARTY_NOTICES.md) record sources and licensing.
 
 ## License and contributions
 
