@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 188" width="900" height="188" role="img" aria-labelledby="title desc">
+  <title id="title">From social media evidence to an action plan</title>
+  <desc id="desc">Four stages light up in sequence: collect exports and profile snapshots, compare like-for-like metrics, generate a Markdown report, and plan a 30-day test.</desc>
+  <style>
+    .step-1 { animation-delay: 0s; }
+    .step-2 { animation-delay: .9s; }
+    .step-3 { animation-delay: 1.8s; }
+    .step-4 { animation-delay: 2.7s; }
+    .highlight { fill: #a9e8cf; opacity: 0; animation-name: signal; animation-duration: 1.8s; animation-timing-function: ease-in-out; }
+    @keyframes signal { 0%, 100% { opacity: 0; } 40%, 65% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .highlight { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="898" height="186" rx="19" fill="#111b2c" stroke="#344662" stroke-width="2"/>
+  <text x="26" y="36" fill="#a9e8cf" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.4">SOCIAL AUDIT WORKFLOW</text>
+  <g fill="#19283d" stroke="#425574">
+    <rect x="26" y="58" width="196" height="101" rx="12"/>
+    <rect x="244" y="58" width="196" height="101" rx="12"/>
+    <rect x="462" y="58" width="196" height="101" rx="12"/>
+    <rect x="680" y="58" width="194" height="101" rx="12"/>
+  </g>
+  <rect class="highlight step-1" x="26" y="58" width="196" height="101" rx="12"/>
+  <rect class="highlight step-2" x="244" y="58" width="196" height="101" rx="12"/>
+  <rect class="highlight step-3" x="462" y="58" width="196" height="101" rx="12"/>
+  <rect class="highlight step-4" x="680" y="58" width="194" height="101" rx="12"/>
+  <path d="M226 108h12m-5-5 5 5-5 5m211-5h12m-5-5 5 5-5 5m211-5h12m-5-5 5 5-5 5" fill="none" stroke="#a9e8cf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <g fill="#f6f9ff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">
+    <text x="42" y="97">Collect</text><text x="260" y="97">Compare</text><text x="478" y="97">Report</text><text x="696" y="97">Act</text>
+  </g>
+  <g fill="#c5d3e9" font-family="Arial, Helvetica, sans-serif" font-size="15">
+    <text x="42" y="125">Exports and profiles</text><text x="260" y="125">Like-for-like metrics</text><text x="478" y="125">Scorecard and findings</text><text x="696" y="125">30-day experiment</text>
+  </g>
+</svg>

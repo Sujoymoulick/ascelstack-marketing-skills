@@ -4,7 +4,7 @@
 
 # AscelStack Marketing Skills
 
-Give your AI coding agent **37 marketing playbooks in one installable Agent Skill**. Use the pack to turn a product, customer segment, and budget into a campaign, acquisition funnel, or revenue plan. It works inside the agent you already use, with no AscelStack account, app server, or database.
+Give your AI coding agent **40 marketing playbooks in one installable Agent Skill**. Use the pack to turn a product, customer segment, and budget into a campaign, social media audit, or revenue plan. It works inside the agent you already use, with no AscelStack account, app server, or database.
 
 ## Install
 
@@ -30,6 +30,45 @@ npx --yes skills@1.10.1 add Sujoymoulick/ascelstack-marketing-skills --skill asc
 
 For Claude Code, Cursor, Gemini CLI, or another supported agent, use its [Skills CLI agent ID](https://github.com/vercel-labs/skills#supported-agents). Add `--global` for a user-level install where your agent supports it. For manual installation, copy the entire [skill folder](./skills/ascelstack-marketing-pack/) into your agent’s skill directory.
 
+## How the skill works
+
+```mermaid
+flowchart TD
+    A["Install one pack with the Skills CLI"] --> B["Open the project in your coding agent"]
+    C["Business goal, audience, reporting period"] --> D["Agent reads the skill and selects a playbook"]
+    B --> D
+    E["Authorized exports, screenshots, or public profile evidence"] --> D
+    D --> F{"Requested deliverable"}
+    F -->|"Social media audit"| G["Check profile, content, metrics, and conversion path"]
+    G --> H["Write a Markdown report with findings and a 30-day plan"]
+    F -->|"Campaign or growth plan"| I["Choose strategy, content, and measurement playbooks"]
+    F -->|"Visual funnel"| J["Return workflow JSON using the bundled schema"]
+```
+
+<p align="center">
+  <img src="./assets/audit-report-flow.svg" width="880" alt="Animated audit walkthrough. Collect exports and profiles, compare equivalent metrics, write a report, then plan a 30-day experiment.">
+</p>
+
+## Generate a social media audit
+
+1. Give the agent your business goal, target audience, account links and reporting period. Attach native analytics exports or redacted screenshots you’re authorized to use. Include a comparable prior period and any tracked leads or sales.
+2. Ask the agent to audit the profiles, recent content and conversion path. Instagram and LinkedIn have dedicated guides. The cross-channel playbook also covers Facebook, TikTok, YouTube, X, Threads, Bluesky, Pinterest, Reddit, Snapchat, and other channels with available evidence.
+3. Ask for a Markdown report with sources, a per-channel scorecard, prioritized findings, and a 30-day plan. The report labels metrics that are unavailable and uses comparable denominators within each channel.
+
+```text
+Use ascelstack-marketing-pack to audit our startup’s Instagram and LinkedIn.
+
+Goal: generate qualified demos for our invoicing product.
+Compare the last 28 complete days with the preceding 28 days.
+Use the attached Instagram Insights and LinkedIn analytics exports.
+Review profile positioning, content formats, CTAs, and the path to a demo.
+Show your sources and rate denominators. Mark untracked leads as unavailable.
+Save the report as reports/social-media-audit.md with three prioritized actions,
+owners, success metrics, and a 30-day review date.
+```
+
+Open the [worked Instagram and LinkedIn report](./skills/ascelstack-marketing-pack/references/playbooks/ascelstack-social-media-audit/examples/startup-social-audit.md), try the example with its [sample CSV](./skills/ascelstack-marketing-pack/references/playbooks/ascelstack-social-media-audit/examples/sample-posts.csv), or start with the [blank report template](./skills/ascelstack-marketing-pack/references/playbooks/ascelstack-social-media-audit/report-template.md).
+
 ## Use it
 
 Open the project in your coding agent and ask it to use **ascelstack-marketing-pack**. The agent reads the shared instructions, then loads the playbook that fits the task. If the skill does not appear immediately, reopen the workspace.
@@ -50,7 +89,7 @@ For a visual workflow handoff, ask for workflow JSON using the [bundled schema](
 - **Sales and revenue** — lead qualification, sales enablement, agency pricing and proposals, SaaS acquisition, onboarding, and local marketing.
 - **Measurement and operations** — experiments, dashboards and KPI definitions, executive reporting, marketing governance, and visual workflow JSON.
 
-Start with the [skill instructions](./skills/ascelstack-marketing-pack/SKILL.md) or browse the [complete index of 37 playbooks](./skills/ascelstack-marketing-pack/references/index.md). The pack includes 32 AscelStack originals and five attributed upstream playbooks.
+Start with the [skill instructions](./skills/ascelstack-marketing-pack/SKILL.md) or browse the [complete index of 40 playbooks](./skills/ascelstack-marketing-pack/references/index.md). The pack includes 33 AscelStack originals and seven attributed upstream playbooks.
 
 ## Update or remove
 
@@ -60,6 +99,16 @@ npx --yes skills@1.10.1 remove ascelstack-marketing-pack --yes
 ```
 
 Use `--global` in place of `--project` when updating a global installation. Add `--global` when removing it.
+
+## Contributors and upstream credits
+
+| Contributor | Contribution |
+| --- | --- |
+| [Sujoy Moulick / AscelStack](https://github.com/Sujoymoulick) | Repository maintainer and original playbook pack |
+| [Corey Haines and Marketing Skills contributors](https://github.com/coreyhaines31/marketingskills/graphs/contributors) | A/B testing, copywriting, customer research, marketing psychology, and onboarding |
+| [vidual-labs and Digital Marketing Skills contributors](https://github.com/vidual-labs/digital-marketing-skills/graphs/contributors) | Source guides adapted for Instagram and LinkedIn organic audits |
+
+See the [full repository contributor list](https://github.com/Sujoymoulick/ascelstack-marketing-skills/graphs/contributors). Vercel’s [Skills CLI](https://github.com/vercel-labs/skills) handles installation.
 
 ## License and contributions
 
