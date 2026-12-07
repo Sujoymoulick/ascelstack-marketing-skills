@@ -66,3 +66,9 @@ Use `--global` in place of `--project` when updating a global installation. Add 
 The original pack is [MIT licensed](./LICENSE). Imported materials retain their original licenses and source attribution. See [third-party notices](./THIRD_PARTY_NOTICES.md).
 
 Open an issue for a broken link, a missing playbook, or an example that needs correction. For a new playbook, include the decision it supports, required inputs, verification steps, and a practical example.
+
+### Review and merge
+
+Contribute from a fork or a feature branch and open a pull request against `main`. Repository-wide ownership is assigned to [@Sujoymoulick](https://github.com/Sujoymoulick). The owner reviews and merges changes. Pushing new commits after approval requires a fresh review.
+
+Maintainer-authored changes still go through pull requests. The owner can use GitHub’s pull-request-only bypass for their own changes because GitHub does not allow authors to approve their own pull requests. Review changes to skill instructions, reference files, dependencies, and installation commands before merging.
