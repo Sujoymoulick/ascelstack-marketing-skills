@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "metadata": {
+    "title": "Kolkata restaurant QR pilot",
+    "description": "Test an offer to set up QR ordering at independent restaurants.",
+    "audience": "Owner-operated restaurants with 10–40 tables in Kolkata",
+    "channels": ["Opt-in local partner referrals", "Geo-targeted search ads"],
+    "budget": {"amount": 10000, "currency": "INR"},
+    "timeline": ["Week 1: demo setup and partner briefing", "Weeks 2–3: acquire and qualify leads", "Week 4: review pilot conversion"]
+  },
+  "objectives": ["Sign two pilot restaurants within four weeks."],
+  "metrics": [{"name":"Qualified demos","target":8,"unit":"demos","period":"4 weeks"},{"name":"Pilot customers","target":2,"unit":"restaurants","period":"4 weeks"}],
+  "skillDependencies": ["ascelstack-qr-ordering-marketing"],
+  "assumptions": ["200 attributable visits × 10% lead rate × 40% demo rate × 25% close rate = 2 pilots."],
+  "nodes": [
+    {"id":"channel","kind":"Channel","label":"Local demand","owner":"Campaign lead","notes":"Allocate ₹6,000 to search, ₹2,000 to partner materials and ₹2,000 to demo operations.","position":{"x":0,"y":20}},
+    {"id":"lead","kind":"Lead capture","label":"Book a QR demo","owner":"Sales","position":{"x":220,"y":20}},
+    {"id":"demo","kind":"Agent skill","label":"Qualify and run demo","skill":"ascelstack-qr-ordering-marketing","owner":"Sales","position":{"x":440,"y":20}},
+    {"id":"pilot","kind":"Conversion","label":"Pilot signed","owner":"Operations","position":{"x":660,"y":20}}
+  ],
+  "edges": [
+    {"id":"one","source":"channel","target":"lead"},
+    {"id":"two","source":"lead","target":"demo","condition":"Merchant confirms table-service fit"},
+    {"id":"three","source":"demo","target":"pilot","condition":"Owner approves one-location pilot"}
+  ]
+}

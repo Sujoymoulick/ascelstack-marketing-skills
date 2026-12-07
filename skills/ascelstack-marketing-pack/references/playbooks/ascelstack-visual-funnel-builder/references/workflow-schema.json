@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "audience": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "channels": {
+          "maxItems": 24,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1200
+          }
+        },
+        "budget": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "number",
+              "minimum": 0
+            },
+            "currency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          },
+          "required": [
+            "amount",
+            "currency"
+          ],
+          "additionalProperties": false
+        },
+        "timeline": {
+          "maxItems": 30,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1200
+          }
+        }
+      },
+      "required": [
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "objectives": {
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 1200
+      }
+    },
+    "metrics": {
+      "maxItems": 40,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "target": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "period": {
+            "type": "string",
+            "maxLength": 1200
+          },
+          "actual": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "name",
+          "target",
+          "unit"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "skillDependencies": {
+      "maxItems": 150,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "assumptions": {
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 1200
+      }
+    },
+    "nodes": {
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,72}$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "Objective",
+              "Audience",
+              "Channel",
+              "Awareness",
+              "Advertisement",
+              "Content",
+              "Landing page",
+              "Lead capture",
+              "Qualification",
+              "Discovery meeting",
+              "Proposal",
+              "Conversion",
+              "Retention",
+              "Referral",
+              "Decision",
+              "Budget",
+              "KPI",
+              "Custom",
+              "Agent skill",
+              "Group"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": -50000,
+                "maximum": 50000
+              },
+              "y": {
+                "type": "number",
+                "minimum": -50000,
+                "maximum": 50000
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ],
+            "additionalProperties": false
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 1200
+          },
+          "owner": {
+            "type": "string",
+            "maxLength": 1200
+          },
+          "skill": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "parent": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,72}$"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "label",
+          "position"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "maxItems": 400,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,72}$"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,72}$"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,72}$"
+          },
+          "condition": {
+            "type": "string",
+            "maxLength": 1200
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "target"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "metadata",
+    "objectives",
+    "metrics",
+    "skillDependencies",
+    "assumptions",
+    "nodes",
+    "edges"
+  ],
+  "additionalProperties": false,
+  "title": "AscelStack Workflow 1.0.0",
+  "description": "IDs must be unique within nodes and edges. Edges link different existing nodes. Parent IDs refer to non-nested Group nodes. Agent skill nodes reference listed skill dependencies."
+}

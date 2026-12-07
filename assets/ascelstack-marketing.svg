@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-labelledby="title desc">
+  <title id="title">AscelStack Marketing Skills</title>
+  <desc id="desc">A branching marketing funnel icon beside the AscelStack Marketing Skills wordmark.</desc>
+  <rect x="1" y="1" width="718" height="158" rx="28" fill="#111b2c" stroke="#344662" stroke-width="2"/>
+  <rect x="25" y="25" width="110" height="110" rx="25" fill="#a9e8cf"/>
+  <g fill="none" stroke="#102a2c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 53h54L90 77v20l-20 10V77z"/>
+    <path d="M63 65h34"/>
+    <path d="M100 91l9-9 9 9m-9-9v28"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="166" y="67" fill="#a9e8cf" font-size="21" font-weight="700" letter-spacing="4">ASCELSTACK</text>
+    <text x="165" y="113" fill="#f6f9ff" font-size="46" font-weight="700" letter-spacing="-1.8">Marketing Skills</text>
+  </g>
+</svg>
