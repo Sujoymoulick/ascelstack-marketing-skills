@@ -25,6 +25,10 @@ Choose the category closest to the requested decision. Add a second playbook whe
 
 - [Social operations](playbooks/ascelstack-social-operations/guide.md) — Use when planning or reviewing Instagram, Facebook, LinkedIn and YouTube marketing, Reels strategy, viral content, content calendars, social audits and community management. Produce a measurable plan with decisions, owners and validation.
 
+- [Social media audit and growth report](playbooks/ascelstack-social-media-audit/guide.md) — Review profiles and content, reconcile platform metrics, and produce a 30-day action plan.
+- [Instagram organic audit and growth](upstream/instagram-organic/guide.md) — Apply format-level checks to an Instagram profile and its Insights export.
+- [LinkedIn organic audit and growth](upstream/linkedin-organic/guide.md) — Review a personal profile or Page and trace posts to qualified demand.
+
 ## SEO and AI search
 
 - [Search visibility](playbooks/ascelstack-search-visibility/guide.md) — Use when planning or reviewing Technical, on-page, off-page, local and international SEO, keyword research, backlinks, schema, Google Business Profile, GEO, AEO, content clusters and website SEO audits. Produce a measurable plan with decisions, owners and validation.

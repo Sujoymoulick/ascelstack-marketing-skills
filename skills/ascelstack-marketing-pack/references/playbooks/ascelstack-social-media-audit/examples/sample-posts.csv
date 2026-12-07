@@ -1,0 +1,9 @@
+window,channel,post_id,format,exposure_metric,exposures,interactions,outbound_clicks,qualified_leads
+prior,Instagram,ig-p1,reel,views,3000,93,,
+prior,Instagram,ig-p2,carousel,views,2000,57,,
+current,Instagram,ig-c1,reel,views,4200,134,,
+current,Instagram,ig-c2,carousel,views,1800,46,,
+prior,LinkedIn,li-p1,text,impressions,1500,48,30,2
+prior,LinkedIn,li-p2,document,impressions,2500,52,50,2
+current,LinkedIn,li-c1,text,impressions,2800,90,70,3
+current,LinkedIn,li-c2,document,impressions,2200,60,55,2

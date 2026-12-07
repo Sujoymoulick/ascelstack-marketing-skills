@@ -1,10 +1,10 @@
 ---
 name: ascelstack-marketing-pack
-description: Plan and review marketing campaigns, build acquisition and retention funnels, write conversion copy, and diagnose performance. Use for marketing strategy, channel selection, buyer research, campaign assets, SEO, paid media, SaaS growth, local businesses, KPI analysis, or AscelStack workflow JSON.
+description: Plan and review marketing campaigns, build acquisition and retention funnels, write conversion copy, and generate social media audit reports. Use for marketing strategy, channel selection, buyer research, campaign assets, SEO, paid media, SaaS growth, local businesses, KPI analysis, Instagram or LinkedIn audits, cross-channel social reports, or AscelStack workflow JSON.
 license: MIT
 metadata:
   author: AscelStack
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # AscelStack Marketing Pack
@@ -21,6 +21,7 @@ Use the bundled playbooks to produce a plan, draft, audit, measurement model, or
 | Channel mix, budgets, and campaign tests | [Channel portfolio](references/playbooks/ascelstack-channel-portfolio/guide.md) and [Campaign operations](references/playbooks/ascelstack-campaign-operations/guide.md) |
 | Customer evidence and market sizing | [Market diagnosis](references/playbooks/ascelstack-market-diagnosis/guide.md) |
 | Copy, persuasion, or conversion assets | [Conversion content](references/playbooks/ascelstack-conversion-content/guide.md). Bring in [Copywriting](references/upstream/copywriting/guide.md) for landing pages or [Marketing psychology](references/upstream/marketing-psychology/guide.md) for buyer behavior. |
+| Audit Instagram, LinkedIn, or other social channels | [Social media audit](references/playbooks/ascelstack-social-media-audit/guide.md), [report template](references/playbooks/ascelstack-social-media-audit/report-template.md), [Instagram](references/upstream/instagram-organic/guide.md), and [LinkedIn](references/upstream/linkedin-organic/guide.md) |
 | Track performance or plan an experiment | [Marketing measurement](references/playbooks/ascelstack-marketing-measurement/guide.md) |
 | Importable workflow JSON | [Visual funnel builder](references/playbooks/ascelstack-visual-funnel-builder/guide.md) and its [schema](references/playbooks/ascelstack-visual-funnel-builder/references/workflow-schema.json) |
 | Other marketing or AscelStack tasks | [Complete playbook index](references/index.md) |
